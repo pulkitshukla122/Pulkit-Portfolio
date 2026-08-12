@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="Pulkit Shukla — Frontend Developer and Cybersecurity student based in Lucknow, India. Portfolio of projects, skills, and certifications.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulkit Shukla | Frontend Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="grain"></div>
+<header>
+  <nav class="nav container">
+    <a href="#top" class="nav-logo">Pulkit Shukla</a>
+    <ul class="nav-list" id="navList">
+      <li><a href="#top" class="nav-link active" data-nav>Home</a></li>
+      <li><a href="#work" class="nav-link" data-nav>Work</a></li>
+      <li><a href="#what-i-do" class="nav-link" data-nav>What I Do</a></li>
+      <li><a href="#skills" class="nav-link" data-nav>Skills</a></li>
+      <li><a href="#contact" class="nav-cta" data-nav>Contact Me</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ============ HOME ============ -->
+  <section class="home">
+    <div class="container home-grid">
+      <div>
+        <div class="home-subtitle"><span class="dot"></span> Hi! I'm Pulkit — based in Lucknow, India</div>
+        <h1 class="home-title">Frontend Developer &<br><span class="typed" id="typed"></span></h1>
+        <p class="home-desc">I build clean, functional interfaces with HTML, CSS, JavaScript and React — and study how the web gets attacked, so I can build it to hold.</p>
+        <div class="home-actions">
+          <a href="#work" class="btn btn-fill">View My Work</a>
+          <a href="#contact" class="btn btn-line">Contact Me</a>
+        </div>
+      </div>
+      <div class="home-orb reveal">
+        <div class="orb-ring r1"></div>
+        <div class="orb-ring r2"></div>
+        <div class="orb-circle-text" id="orbText"></div>
+        <div class="orb-core">
+    <img src="images/pulkit.jpg" alt="Pulkit Shukla"
+         style="width:100%; height:100%; object-fit:cover; border-radius:50%;">
+</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div class="reveal">
+        <div class="eyebrow">About Me</div>
+        <h2 class="about-title">A <span>Cybersecurity</span> student who also loves <span>front-end development</span> — disciplined, curious, and always building.</h2>
+        <p class="about-desc">I'm a Computer Science & Engineering undergraduate specializing in Cybersecurity at Shri Ramswaroop Memorial College of Engineering and Management, Lucknow. I don't have formal work experience yet — I'm using this time to build real projects instead of waiting for a title to make them count. Day to day I focus on frontend development with HTML, CSS, JavaScript and React, while studying ethical hacking essentials on the side.</p>
+        <div class="home-actions" style="margin-top:30px;">
+          <a href="#contact" class="btn btn-fill">Get In Touch</a>
+        </div>
+      </div>
+      <div class="about-stats reveal">
+        <div class="about-stat"><div class="num">3</div><div class="lab">Projects built</div></div>
+        <div class="about-stat"><div class="num">3</div><div class="lab">Certifications earned</div></div>
+        <div class="about-stat"><div class="num">2028</div><div class="lab">Graduating year</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section id="work">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Portfolio</div>
+        <h2 class="sec-title">View My <span>Work</span></h2>
+      </div>
+      <div class="work-layout reveal">
+        <div class="work-list" id="workList">
+          <div class="work-row active" data-index="0">
+            <span class="wnum">01</span><span class="wname">Web Security Analysis Tool</span>
+          </div>
+          <div class="work-row" data-index="1">
+            <span class="wnum">02</span><span class="wname">Task Automation Framework</span>
+          </div>
+          <div class="work-row" data-index="2">
+            <span class="wnum">03</span><span class="wname">Student Management System</span>
+          </div>
+        </div>
+        <div class="work-panel" id="workPanel">
+          <!-- filled by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHAT I DO ============ -->
+  <section id="what-i-do">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Focus Areas</div>
+        <h2 class="sec-title">What I <span>Do</span></h2>
+      </div>
+      <div class="accordion reveal" id="accordion">
+        <div class="acc-item open">
+          <button class="acc-head" data-acc>
+            <div class="acc-head-left">
+              <div class="acc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+              <div><h3>Frontend Development</h3><p>Interfaces people actually enjoy using</p></div>
+            </div>
+            <svg class="acc-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="acc-body">
+            <div class="acc-body-inner">
+              <span>Responsive layouts</span><span>React components</span><span>Accessible UI</span><span>Cross-browser testing</span>
+            </div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-head" data-acc>
+            <div class="acc-head-left">
+              <div class="acc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+              <div><h3>Cybersecurity & Ethical Hacking</h3><p>Finding the cracks before they matter</p></div>
+            </div>
+            <svg class="acc-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="acc-body">
+            <div class="acc-body-inner">
+              <span>Vulnerability scanning</span><span>XSS / SQLi testing</span><span>Security reporting</span><span>Network security basics</span>
+            </div>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-head" data-acc>
+            <div class="acc-head-left">
+              <div class="acc-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+              <div><h3>Automation & Scripting</h3><p>Getting the repetitive stuff out of the way</p></div>
+            </div>
+            <svg class="acc-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="acc-body">
+            <div class="acc-body-inner">
+              <span>Python automation</span><span>Workflow scripts</span><span>File management tools</span><span>Process optimization</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills">
+    <div class="container">
+      <div class="sec-head center">
+        <div class="eyebrow">Toolkit</div>
+        <h2 class="sec-title">My <span>Skills</span></h2>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill-col">
+          <h4>Frontend</h4>
+          <ul>
+            <li><span class="skill-dot"></span>HTML</li>
+            <li><span class="skill-dot"></span>CSS</li>
+            <li><span class="skill-dot"></span>JavaScript</li>
+            <li><span class="skill-dot"></span>React.js</li>
+          </ul>
+        </div>
+        <div class="skill-col">
+          <h4>Languages</h4>
+          <ul>
+            <li><span class="skill-dot"></span>Java</li>
+            <li><span class="skill-dot"></span>Python</li>
+            <li><span class="skill-dot"></span>C</li>
+            <li><span class="skill-dot"></span>SQL</li>
+          </ul>
+        </div>
+        <div class="skill-col">
+          <h4>Security</h4>
+          <ul>
+            <li><span class="skill-dot"></span>Ethical Hacking</li>
+            <li><span class="skill-dot"></span>Web App Security</li>
+            <li><span class="skill-dot"></span>Network Security</li>
+            <li><span class="skill-dot"></span>Vulnerability Assessment</li>
+          </ul>
+        </div>
+        <div class="skill-col">
+          <h4>Tools</h4>
+          <ul>
+            <li><span class="skill-dot"></span>Git & GitHub</li>
+            <li><span class="skill-dot"></span>Linux</li>
+            <li><span class="skill-dot"></span>Docker</li>
+            <li><span class="skill-dot"></span>MySQL</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATIONS ============ -->
+  <section id="certifications">
+    <div class="container">
+      <div class="sec-head center">
+        <div class="eyebrow">Credentials</div>
+        <h2 class="sec-title">Verified <span>Certifications</span></h2>
+      </div>
+      <div class="cert-track reveal">
+        <div class="cert-card">
+          <div class="cert-top">
+            <div class="cert-check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg></div>
+          </div>
+          <h3>Certified Ethical Hacking — Web Attacks Project</h3>
+          <p class="issuer">Infosys</p>
+          <a href="#" class="cert-link">View credential →</a>
+        </div>
+        <div class="cert-card">
+          <div class="cert-top">
+            <div class="cert-check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg></div>
+          </div>
+          <h3>Ethical Hacking Essentials</h3>
+          <p class="issuer">EC-Council</p>
+          <a href="#" class="cert-link">View credential →</a>
+        </div>
+        <div class="cert-card">
+          <div class="cert-top">
+            <div class="cert-check"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg></div>
+          </div>
+          <h3>Certified Web Developer, From Scratch</h3>
+          <p class="issuer">Eduonix</p>
+          <a href="#" class="cert-link">View credential →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <div class="container">
+      <div class="sec-head">
+        <div class="eyebrow">Get In Touch</div>
+        <h2 class="sec-title">Contact <span>Me</span></h2>
+      </div>
+      <div class="contact-inner reveal">
+        <form id="contactForm">
+          <div class="field">
+            <label for="cname">Name</label>
+            <input type="text" id="cname" name="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="cemail">Email</label>
+            <input type="email" id="cemail" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="cmessage">Message</label>
+            <textarea id="cmessage" name="message" placeholder="Tell me about your project or opportunity"></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Send Message</button>
+          <p class="form-note">This opens your email client with the message pre-filled — nothing is sent from this page directly.</p>
+        </form>
+
+        <div class="contact-card">
+          <h3>Contact info</h3>
+          <div class="contact-row">
+            <div class="ci"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg></div>
+            <div><div class="lab">Email</div><a href="mailto:pulkitpandit9151@gmail.com">pulkitpandit9151@gmail.com</a></div>
+          </div>
+          <div class="contact-row">
+            <div class="ci"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div><div class="lab">Phone</div><a href="tel:+918127201163">+91-8127201163</a></div>
+          </div>
+          <div class="contact-row">
+            <div class="ci"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+            <div><div class="lab">LinkedIn</div><a href="https://linkedin.com/in/pulkit1163" target="_blank" rel="noopener">linkedin.com/in/pulkit1163</a></div>
+          </div>
+          <div class="contact-row">
+            <div class="ci"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></div>
+            <div><div class="lab">GitHub</div><a href="https://github.com/pulkitshukla122" target="_blank" rel="noopener">github.com/pulkitshukla122</a></div>
+          </div>
+          <div class="contact-row">
+            <div class="ci"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="lab">Location</div><span class="val">Lucknow, Uttar Pradesh, India</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+      <div class="footer-social">
+        <a href="mailto:pulkitpandit9151@gmail.com" aria-label="Email"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg></a>
+        <a href="https://linkedin.com/in/pulkit1163" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        <a href="https://github.com/pulkitshukla122" target="_blank" rel="noopener" aria-label="GitHub"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+      </div>
+    <div class="footer-bottom">© 2026 Pulkit Shukla. All rights reserved.</div>
+  <div class="india-time">
+  INDIA TIME - <span id="indiaTime">00:00:00 PM</span>
+</div>
+</div>
+</footer>
+
+<button class="scroll-up" id="scrollUp" aria-label="Scroll to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+<script src="./script.js"></script>
+</body>
+</html>
